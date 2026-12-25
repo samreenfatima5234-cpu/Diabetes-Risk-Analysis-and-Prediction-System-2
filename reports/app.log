@@ -1,0 +1,92 @@
+2026-12-13 17:24:30,289 | INFO | core.loader | Loaded data/diabetes_prediction_dataset.csv: 100000 rows, 9 columns
+2026-12-13 17:24:30,339 | INFO | core.cleaning | smoking_no_info_found -> 35816
+2026-12-13 17:24:30,354 | INFO | core.cleaning | rows_dropped_missing_target -> 0
+2026-12-13 17:24:30,411 | INFO | core.cleaning | duplicates_removed -> 3854
+2026-12-13 17:24:30,423 | INFO | core.cleaning | bmi_outliers_capped -> 5354
+2026-12-13 17:24:30,442 | INFO | core.cleaning | total_outliers_found -> 10439
+2026-12-13 17:24:30,670 | INFO | core.cleaning | train_rows -> 76916
+2026-12-13 17:24:30,671 | INFO | core.cleaning | test_rows -> 19230
+2026-12-13 17:24:30,838 | INFO | core.cleaning | metrics -> {'accuracy': 0.8834, 'precision': 0.4223, 'recall': 0.8744, 'f1': 0.5695, 'baseline_accuracy': 0.9118}
+2026-12-13 17:24:31,065 | INFO | core.pipeline | Saved reports\cleaned_data.csv and reports\summary.json
+2026-12-13 17:24:31,066 | INFO | core.pipeline | Pipeline mukammal.
+2026-12-13 17:25:28,887 | INFO | core.loader | Loaded data/diabetes_prediction_dataset.csv: 100000 rows, 9 columns
+2026-12-13 17:25:28,929 | INFO | core.cleaning | smoking_no_info_found -> 35816
+2026-12-13 17:25:28,939 | INFO | core.cleaning | rows_dropped_missing_target -> 0
+2026-12-13 17:25:28,990 | INFO | core.cleaning | duplicates_removed -> 3854
+2026-12-13 17:25:28,999 | INFO | core.cleaning | bmi_outliers_capped -> 5354
+2026-12-13 17:25:29,018 | INFO | core.cleaning | total_outliers_found -> 10439
+2026-12-13 17:25:29,190 | INFO | core.cleaning | train_rows -> 76916
+2026-12-13 17:25:29,190 | INFO | core.cleaning | test_rows -> 19230
+2026-12-13 17:25:29,372 | INFO | core.cleaning | metrics -> {'accuracy': 0.8834, 'precision': 0.4223, 'recall': 0.8744, 'f1': 0.5695, 'baseline_accuracy': 0.9118}
+2026-12-13 17:25:29,633 | INFO | core.pipeline | Saved reports\cleaned_data.csv and reports\summary.json
+2026-12-13 17:25:29,634 | INFO | core.pipeline | Pipeline mukammal.
+2026-12-13 17:33:34,904 | INFO | core.loader | Loaded A:\diabties\data\diabetes_prediction_dataset.csv: 100000 rows, 9 columns
+2026-12-13 17:33:35,007 | INFO | core.cleaning | smoking_no_info_found -> 35816
+2026-12-13 17:33:35,026 | INFO | core.cleaning | rows_dropped_missing_target -> 0
+2026-12-13 17:33:35,087 | INFO | core.cleaning | duplicates_removed -> 3854
+2026-12-13 17:33:35,099 | INFO | core.cleaning | bmi_outliers_capped -> 5354
+2026-12-13 17:33:35,119 | INFO | core.cleaning | total_outliers_found -> 10439
+2026-12-13 17:33:35,354 | INFO | core.cleaning | train_rows -> 76916
+2026-12-13 17:33:35,354 | INFO | core.cleaning | test_rows -> 19230
+2026-12-13 17:33:35,540 | INFO | core.cleaning | metrics -> {'accuracy': 0.8834, 'precision': 0.4223, 'recall': 0.8744, 'f1': 0.5695, 'baseline_accuracy': 0.9118}
+2026-12-13 17:33:35,540 | INFO | core.pipeline | Pipeline mukammal.
+2026-12-13 17:34:15,416 | INFO | core.loader | Loaded A:\diabties\data\diabetes_prediction_dataset.csv: 100000 rows, 9 columns
+2026-12-13 17:34:15,475 | INFO | core.cleaning | smoking_no_info_found -> 35816
+2026-12-13 17:34:15,489 | INFO | core.cleaning | rows_dropped_missing_target -> 0
+2026-12-13 17:34:15,563 | INFO | core.cleaning | duplicates_removed -> 3854
+2026-12-13 17:34:15,576 | INFO | core.cleaning | bmi_outliers_capped -> 5354
+2026-12-13 17:34:15,606 | INFO | core.cleaning | total_outliers_found -> 10439
+2026-12-13 17:34:15,789 | INFO | core.cleaning | train_rows -> 72109
+2026-12-13 17:34:15,790 | INFO | core.cleaning | test_rows -> 24037
+2026-12-13 17:34:16,089 | INFO | core.cleaning | metrics -> {'accuracy': 0.8833, 'precision': 0.4225, 'recall': 0.8774, 'f1': 0.5703, 'baseline_accuracy': 0.9118}
+2026-12-13 17:34:16,090 | INFO | core.pipeline | Pipeline mukammal.
+2026-12-13 17:34:16,805 | INFO | core.loader | Loaded A:\diabties\data\diabetes_prediction_dataset.csv: 100000 rows, 9 columns
+2026-12-13 17:34:16,865 | INFO | core.cleaning | smoking_no_info_found -> 35816
+2026-12-13 17:34:16,878 | INFO | core.cleaning | rows_dropped_missing_target -> 0
+2026-12-13 17:34:16,957 | INFO | core.cleaning | duplicates_removed -> 3854
+2026-12-13 17:34:16,966 | INFO | core.cleaning | bmi_outliers_capped -> 5354
+2026-12-13 17:34:17,003 | INFO | core.cleaning | total_outliers_found -> 10439
+2026-12-13 17:34:17,191 | INFO | core.cleaning | train_rows -> 62494
+2026-12-13 17:34:17,192 | INFO | core.cleaning | test_rows -> 33652
+2026-12-13 17:34:17,429 | INFO | core.cleaning | metrics -> {'accuracy': 0.8842, 'precision': 0.4243, 'recall': 0.8747, 'f1': 0.5714, 'baseline_accuracy': 0.9118}
+2026-12-13 17:34:17,429 | INFO | core.pipeline | Pipeline mukammal.
+2026-12-13 17:36:09,460 | INFO | core.loader | Loaded A:\diabties\data\diabetes_prediction_dataset.csv: 100000 rows, 9 columns
+2026-12-13 17:36:09,530 | INFO | core.cleaning | smoking_no_info_found -> 35816
+2026-12-13 17:36:09,546 | INFO | core.cleaning | rows_dropped_missing_target -> 0
+2026-12-13 17:36:09,617 | INFO | core.cleaning | duplicates_removed -> 3854
+2026-12-13 17:36:09,626 | INFO | core.cleaning | bmi_outliers_capped -> 5354
+2026-12-13 17:36:09,651 | INFO | core.cleaning | total_outliers_found -> 10439
+2026-12-13 17:36:09,840 | INFO | core.cleaning | train_rows -> 57687
+2026-12-13 17:36:09,841 | INFO | core.cleaning | test_rows -> 38459
+2026-12-13 17:36:10,110 | INFO | core.cleaning | metrics -> {'accuracy': 0.8836, 'precision': 0.4233, 'recall': 0.8818, 'f1': 0.572, 'baseline_accuracy': 0.9118}
+2026-12-13 17:36:10,111 | INFO | core.pipeline | Pipeline mukammal.
+2026-12-13 17:36:16,540 | INFO | core.loader | Loaded A:\diabties\data\diabetes_prediction_dataset.csv: 100000 rows, 9 columns
+2026-12-13 17:36:16,603 | INFO | core.cleaning | smoking_no_info_found -> 35816
+2026-12-13 17:36:16,620 | INFO | core.cleaning | rows_dropped_missing_target -> 0
+2026-12-13 17:36:16,687 | INFO | core.cleaning | duplicates_removed -> 3854
+2026-12-13 17:36:16,696 | INFO | core.cleaning | bmi_outliers_capped -> 5354
+2026-12-13 17:36:16,721 | INFO | core.cleaning | total_outliers_found -> 10439
+2026-12-13 17:36:16,902 | INFO | core.cleaning | train_rows -> 86531
+2026-12-13 17:36:16,903 | INFO | core.cleaning | test_rows -> 9615
+2026-12-13 17:36:17,201 | INFO | core.cleaning | metrics -> {'accuracy': 0.8816, 'precision': 0.417, 'recall': 0.8597, 'f1': 0.5616, 'baseline_accuracy': 0.9118}
+2026-12-13 17:36:17,202 | INFO | core.pipeline | Pipeline mukammal.
+2026-12-13 17:49:00,455 | INFO | core.loader | Loaded A:\diabties\data\diabetes_prediction_dataset.csv: 100000 rows, 9 columns
+2026-12-13 17:49:00,788 | INFO | core.cleaning | smoking_no_info_found -> 35816
+2026-12-13 17:49:00,844 | INFO | core.cleaning | rows_dropped_missing_target -> 0
+2026-12-13 17:49:01,416 | INFO | core.cleaning | duplicates_removed -> 3854
+2026-12-13 17:49:01,475 | INFO | core.cleaning | bmi_outliers_capped -> 5354
+2026-12-13 17:49:01,583 | INFO | core.cleaning | total_outliers_found -> 10439
+2026-12-13 17:49:02,060 | INFO | core.cleaning | train_rows -> 67302
+2026-12-13 17:49:02,064 | INFO | core.cleaning | test_rows -> 28844
+2026-12-13 17:49:02,601 | INFO | core.cleaning | metrics -> {'accuracy': 0.883, 'precision': 0.4217, 'recall': 0.8766, 'f1': 0.5694, 'baseline_accuracy': 0.9118}
+2026-12-13 17:49:02,602 | INFO | core.pipeline | Pipeline mukammal.
+2026-12-13 17:49:08,079 | INFO | core.loader | Loaded A:\diabties\data\diabetes_prediction_dataset.csv: 100000 rows, 9 columns
+2026-12-13 17:49:08,157 | INFO | core.cleaning | smoking_no_info_found -> 35816
+2026-12-13 17:49:08,172 | INFO | core.cleaning | rows_dropped_missing_target -> 0
+2026-12-13 17:49:08,239 | INFO | core.cleaning | duplicates_removed -> 3854
+2026-12-13 17:49:08,249 | INFO | core.cleaning | bmi_outliers_capped -> 5354
+2026-12-13 17:49:08,275 | INFO | core.cleaning | total_outliers_found -> 10439
+2026-12-13 17:49:08,459 | INFO | core.cleaning | train_rows -> 57687
+2026-12-13 17:49:08,460 | INFO | core.cleaning | test_rows -> 38459
+2026-12-13 17:49:08,660 | INFO | core.cleaning | metrics -> {'accuracy': 0.9595, 'precision': 0.8696, 'recall': 0.6369, 'f1': 0.7353, 'baseline_accuracy': 0.9118}
+2026-12-13 17:49:08,662 | INFO | core.pipeline | Pipeline mukammal.

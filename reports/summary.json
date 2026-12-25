@@ -1,0 +1,38 @@
+{
+  "rows_before_cleaning": 100000,
+  "rows_after_cleaning": 96146,
+  "cleaning_report": {
+    "smoking_no_info_found": 35816,
+    "rows_dropped_missing_target": 0,
+    "duplicates_removed": 3854,
+    "bmi_outliers_capped": 5354
+  },
+  "model": "LogisticRegression",
+  "balanced": true,
+  "test_size": 0.2,
+  "metrics": {
+    "accuracy": 0.8834,
+    "precision": 0.4223,
+    "recall": 0.8744,
+    "f1": 0.5695,
+    "baseline_accuracy": 0.9118
+  },
+  "confusion_matrix [[TN, FP], [FN, TP]]": [
+    [
+      15505,
+      2029
+    ],
+    [
+      213,
+      1483
+    ]
+  ],
+  "top_correlations_with_diabetes": {
+    "blood_glucose_level": 0.424,
+    "HbA1c_level": 0.406,
+    "age": 0.265,
+    "bmi": 0.212,
+    "hypertension": 0.196,
+    "heart_disease": 0.171
+  }
+}
